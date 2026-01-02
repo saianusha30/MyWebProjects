@@ -1,0 +1,31 @@
+* {
+    box-sizing:border-box
+}
+body{
+    font-family:Blue;
+}
+header{
+    text-align:center;
+}
+.container{
+    width:40%;
+    margin:auto;
+    padding:20px;
+    border:20px orange;
+}
+
+input,button {
+    width:100%;
+    padding=10px;
+    margin:10px;
+}
+button{
+    background-color:green;
+    color:white;
+}
+
+@media (maxx-width: 600px) {
+    .container {
+        width: 90%;
+    }
+}
